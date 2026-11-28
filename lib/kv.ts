@@ -23,8 +23,17 @@ export interface KV {
   lrange<T>(key: string, count: number): Promise<T[]>;
 }
 
-const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
-const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
+// Vercel may prefix these with the store name (e.g. MURDERMYSTERYRUN_KV_REST_API_URL), so match by suffix.
+function env(...suffixes: string[]) {
+  for (const s of suffixes) if (process.env[s]) return process.env[s];
+  for (const s of suffixes) {
+    const k = Object.keys(process.env).find((key) => key.endsWith(`_${s}`) && !key.includes("READ_ONLY"));
+    if (k && process.env[k]) return process.env[k];
+  }
+  return undefined;
+}
+const url = env("KV_REST_API_URL", "UPSTASH_REDIS_REST_URL");
+const token = env("KV_REST_API_TOKEN", "UPSTASH_REDIS_REST_TOKEN");
 
 export const usingRedis = Boolean(url && token);
 
