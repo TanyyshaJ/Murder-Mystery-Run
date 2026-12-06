@@ -67,6 +67,7 @@ function same(a: string, b: string) {
 }
 /** The owner's private way in — free events, every host, every event. */
 export function isOwnerPassword(pw: string) {
-  const real = process.env.OWNER_PASSWORD || (process.env.NODE_ENV !== "production" ? "owner-dev" : "");
-  return Boolean(real) && same(pw, real);
+  // Trimmed on both sides: a stray space from copy-pasting shouldn't lock you out.
+  const real = (process.env.OWNER_PASSWORD || (process.env.NODE_ENV !== "production" ? "owner-dev" : "")).trim();
+  return Boolean(real) && same(pw.trim(), real);
 }
