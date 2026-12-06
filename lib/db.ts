@@ -20,7 +20,17 @@ export type GameEvent = {
   caseIds: string[];
   code: string; // 6-char join code
   cohostPinHash: string | null;
-  payment: { state: PaymentState; amount: number; note: string; at: number | null };
+  payment: {
+    state: PaymentState;
+    amount: number;
+    note: string;
+    at: number | null;
+    method?: "razorpay" | "manual";
+    orderId?: string;
+    paymentId?: string;
+  };
+  /** The Razorpay order the host is currently paying. Cleared if the plan or cases change. */
+  pendingOrder?: { id: string; amount: number; createdAt: number } | null;
   registrationOpen: boolean;
   assignment: "auto" | string;
   revealedAt: number | null;
@@ -60,6 +70,7 @@ const K = {
   audio: (t: string) => `mr:audio:${t}`,
   eggs: (t: string) => `mr:eggs:${t}`,
   log: (e: string) => `mr:log:${e}`,
+  payments: "mr:payments",
 };
 
 export const normName = (n: string) => n.trim().toLowerCase().replace(/\s+/g, " ");
@@ -273,3 +284,39 @@ export const setEggs = (t: string, n: number) => kv.set(K.eggs(t), Math.max(0, M
 export const log = (eventId: string, by: string, text: string) =>
   kv.lpush(K.log(eventId), { at: Date.now(), by, text } satisfies LogEntry, 150);
 export const getLog = (eventId: string) => kv.lrange<LogEntry>(K.log(eventId), 60);
+
+/* ───────────── payments ───────────── */
+
+export type PaymentRecord = {
+  at: number;
+  eventId: string;
+  eventName: string;
+  hostId: string;
+  amount: number;
+  orderId: string;
+  paymentId: string;
+  via: "checkout" | "webhook";
+  ok: boolean;
+  note?: string;
+};
+export const getPayments = () => kv.lrange<PaymentRecord>(K.payments, 100);
+export const recordPayment = (r: PaymentRecord) => kv.lpush(K.payments, r, 500);
+
+/** Activates an event after a verified Razorpay payment. Safe to call twice (checkout + webhook). */
+export async function markPaidByRazorpay(eventId: string, p: { orderId: string; paymentId: string; amountPaise: number; via: "checkout" | "webhook" }) {
+  const ev = await getEvent(eventId);
+  if (!ev) return { ok: false, reason: "event not found" } as const;
+  if (ev.payment.state !== "unpaid") return { ok: true, already: true } as const;
+  const base = { at: Date.now(), eventId, eventName: ev.name, hostId: ev.hostId, amount: p.amountPaise / 100, orderId: p.orderId, paymentId: p.paymentId, via: p.via };
+  // Only the order created for the current plan and cases can activate the event.
+  if (!ev.pendingOrder || ev.pendingOrder.id !== p.orderId || ev.pendingOrder.amount !== p.amountPaise) {
+    await recordPayment({ ...base, ok: false, note: "Order or amount doesn't match the event's current price. Check in Razorpay and activate manually." });
+    return { ok: false, reason: "order mismatch" } as const;
+  }
+  ev.payment = { state: "paid", amount: p.amountPaise / 100, note: "Razorpay", at: Date.now(), method: "razorpay", orderId: p.orderId, paymentId: p.paymentId };
+  ev.pendingOrder = null;
+  await kv.set(K.event(ev.id), ev);
+  await recordPayment({ ...base, ok: true });
+  await log(ev.id, "Razorpay", `payment of ₹${p.amountPaise / 100} received — event activated`);
+  return { ok: true } as const;
+}

@@ -19,7 +19,7 @@ type Ev = {
   payment: { state: "unpaid" | "paid" | "comp"; amount: number; note: string };
   revealedAt: number | null;
 };
-type Detail = { event: Ev; teams: number; started: boolean; payTo: { upi: string; whatsapp: string } };
+type Detail = { event: Ev; teams: number; started: boolean; payTo: { upi: string; whatsapp: string; razorpay: boolean } };
 
 const today = () => new Date().toISOString().slice(0, 10);
 
@@ -89,7 +89,7 @@ export function EventSetup({ mode, id, cases, isOwner }: { mode: "create" | "own
       <main className="mx-auto max-w-4xl space-y-6 px-4 pt-8">
         <Link href={back} className="label inline-flex min-h-10 items-center hover:text-cream">← All events</Link>
 
-        {d && <PaymentPanel d={d} />}
+        {d && <PaymentPanel d={d} onPaid={load} />}
 
         {d && paid && (
           <section className="card grid gap-5 p-5 sm:grid-cols-2">
@@ -178,8 +178,27 @@ export function EventSetup({ mode, id, cases, isOwner }: { mode: "create" | "own
   );
 }
 
-function PaymentPanel({ d }: { d: Detail }) {
+type RzpResponse = { razorpay_order_id: string; razorpay_payment_id: string; razorpay_signature: string };
+declare global {
+  interface Window {
+    Razorpay?: new (o: Record<string, unknown>) => { open: () => void; on: (e: string, cb: (r: { error?: { description?: string } }) => void) => void };
+  }
+}
+function loadCheckout() {
+  return new Promise<boolean>((res) => {
+    if (window.Razorpay) return res(true);
+    const s = document.createElement("script");
+    s.src = "https://checkout.razorpay.com/v1/checkout.js";
+    s.onload = () => res(true);
+    s.onerror = () => res(false);
+    document.body.appendChild(s);
+  });
+}
+
+function PaymentPanel({ d, onPaid }: { d: Detail; onPaid: () => Promise<void> }) {
   const e = d.event;
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<{ t: string; bad?: boolean } | null>(null);
   if (e.payment.state !== "unpaid") {
     return (
       <div className="flex flex-wrap items-center gap-3 rounded-xl border border-[#4a8c5c]/50 bg-[#4a8c5c]/15 p-4">
@@ -188,6 +207,43 @@ function PaymentPanel({ d }: { d: Detail }) {
       </div>
     );
   }
+
+  async function pay() {
+    setBusy(true);
+    setMsg(null);
+    try {
+      if (!(await loadCheckout()) || !window.Razorpay) throw new Error("Couldn't load the payment window. Check your connection and try again.");
+      const o = await api<{ key: string; orderId: string; amount: number; name: string; description: string; prefill: Record<string, string> }>(`/api/host/events/${e.id}/checkout`, { body: {} });
+      const rzp = new window.Razorpay({
+        key: o.key,
+        order_id: o.orderId,
+        amount: o.amount,
+        currency: "INR",
+        name: o.name,
+        description: o.description,
+        prefill: o.prefill,
+        notes: { eventId: e.id, code: e.code },
+        theme: { color: "#f2c230" },
+        handler: async (r: RzpResponse) => {
+          setMsg({ t: "Payment received. Activating your event…" });
+          try {
+            await api(`/api/host/events/${e.id}/verify`, { body: r });
+            await onPaid();
+          } catch (err) {
+            setMsg({ t: (err as Error).message, bad: true });
+          }
+          setBusy(false);
+        },
+        modal: { ondismiss: () => setBusy(false) },
+      });
+      rzp.on("payment.failed", (r) => setMsg({ t: r.error?.description || "Payment failed. No money was taken. Try again.", bad: true }));
+      rzp.open();
+    } catch (err) {
+      setMsg({ t: (err as Error).message, bad: true });
+      setBusy(false);
+    }
+  }
+
   const note = `${e.code} ${e.name}`.slice(0, 50);
   return (
     <section className="overflow-hidden rounded-xl border border-tape/50">
@@ -195,27 +251,29 @@ function PaymentPanel({ d }: { d: Detail }) {
       <div className="space-y-3 bg-tape/10 p-5">
         <p className="label !text-tape">Step 2 · Activate your event</p>
         <p className="text-cream">
-          Pay <span className="font-display text-2xl font-extrabold text-tape">{rupees(e.payment.amount)}</span> to activate. Teams can register as soon as it&apos;s active.
+          Pay <span className="font-display text-2xl font-extrabold text-tape">{rupees(e.payment.amount)}</span> to activate. Teams can register the moment it&apos;s paid.
         </p>
-        {d.payTo.upi ? (
+        {d.payTo.razorpay ? (
+          <>
+            <button className="btn btn-primary !min-h-14 px-8" disabled={busy} onClick={pay}>{busy ? "Waiting for payment…" : `Pay ${rupees(e.payment.amount)} now`}</button>
+            <p className="text-xs text-fog">UPI, cards, netbanking and wallets via Razorpay. Your event activates automatically.</p>
+          </>
+        ) : d.payTo.upi ? (
           <ol className="list-decimal space-y-1 pl-5 text-sm text-fog">
             <li>Pay by UPI to <span className="font-mono text-cream">{d.payTo.upi}</span></li>
             <li>Put <span className="font-mono text-cream">{e.code}</span> in the payment note so we can match it.</li>
-            <li>We activate your event within a few hours{d.payTo.whatsapp ? ", or message us for a faster check" : ""}.</li>
+            <li>We activate your event within a few hours.</li>
           </ol>
         ) : (
           <p className="text-sm text-fog">Online payments are being set up. Message us to activate this event.</p>
         )}
+        {msg && <p className={`text-sm ${msg.bad ? "text-blood" : "text-tape"}`}>{msg.t}</p>}
         <div className="flex flex-wrap gap-2">
-          {d.payTo.upi && (
-            <a className="btn btn-primary btn-sm" href={`upi://pay?pa=${encodeURIComponent(d.payTo.upi)}&am=${e.payment.amount}&cu=INR&tn=${encodeURIComponent(note)}`}>
-              Pay with a UPI app
-            </a>
+          {!d.payTo.razorpay && d.payTo.upi && (
+            <a className="btn btn-primary btn-sm" href={`upi://pay?pa=${encodeURIComponent(d.payTo.upi)}&am=${e.payment.amount}&cu=INR&tn=${encodeURIComponent(note)}`}>Pay with a UPI app</a>
           )}
           {d.payTo.whatsapp && (
-            <a className="btn btn-ghost btn-sm" target="_blank" rel="noreferrer" href={`https://wa.me/${d.payTo.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(`Hi! I've paid for event ${e.code} (${e.name}).`)}`}>
-              Message us on WhatsApp
-            </a>
+            <a className="btn btn-ghost btn-sm" target="_blank" rel="noreferrer" href={`https://wa.me/${d.payTo.whatsapp.replace(/\D/g, "")}?text=${encodeURIComponent(`Hi! Question about my event ${e.code} (${e.name}).`)}`}>Message us on WhatsApp</a>
           )}
         </div>
       </div>

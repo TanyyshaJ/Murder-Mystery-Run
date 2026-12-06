@@ -12,12 +12,15 @@ A live murder mystery for run clubs. Hosts buy an event, pick cases and act as G
 
 ## Money
 Hosts pay per event (Small ₹1,499 / 15 teams, Large ₹2,999 / 40 teams, 3 cases included, ₹299 per extra case).
-Until online payments are added, hosts pay by UPI and you press **Mark paid** in `/owner`. Your own events are free.
+With Razorpay keys set, hosts pay in a Razorpay checkout and the event activates automatically (verified signature + a webhook as backup). Every payment shows in `/owner` → Payments.
+Without keys, hosts are shown your UPI ID and you press **Mark paid** in `/owner`. Your own events are free.
 
 ## Environment variables (Vercel → Settings → Environment Variables)
 - `OWNER_PASSWORD` – your private owner password
 - `SESSION_SECRET` – long random string
 - `PAYMENT_UPI_ID` – UPI ID hosts pay to (e.g. name@okhdfcbank)
+- `RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET` – from Razorpay Dashboard → Account & Settings → API Keys
+- `RAZORPAY_WEBHOOK_SECRET` – the secret you type when adding the webhook (URL: `https://YOUR-SITE/api/razorpay/webhook`, events: `payment.captured`, `order.paid`)
 - `CONTACT_WHATSAPP` – optional, your WhatsApp number with country code (e.g. 919876543210)
 - `NEXT_PUBLIC_BRAND_NAME` – optional, the product name once decided
 - Upstash Redis variables – added automatically by the Upstash integration. All data lives under the `mr:` key prefix.

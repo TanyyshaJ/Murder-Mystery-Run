@@ -8,7 +8,8 @@ import { rupees } from "@/lib/config";
 
 type Host = { id: string; email: string; name: string; club: string; createdAt: number };
 type Ev = { id: string; hostId: string; name: string; date: string; code: string; plan: string; caseIds: string[]; teams: number; payment: { state: "unpaid" | "paid" | "comp"; amount: number; note: string }; revealedAt: number | null };
-type State = { hosts: Host[]; events: Ev[]; revenue: number; health: { storage: string; production: boolean; paymentDetails: boolean } };
+type Payment = { at: number; eventId: string; eventName: string; hostId: string; amount: number; orderId: string; paymentId: string; via: string; ok: boolean; note?: string };
+type State = { hosts: Host[]; events: Ev[]; revenue: number; payments: Payment[]; health: { storage: string; production: boolean; paymentDetails: boolean; razorpay: boolean; webhook: boolean } };
 
 export function OwnerConsole() {
   const [s, setS] = useState<State | null>(null);
@@ -36,7 +37,8 @@ export function OwnerConsole() {
       <TopBar sub="Owner console" home="/owner" right={<LogoutButton />} />
       <main className="mx-auto max-w-6xl space-y-6 px-4 pt-6">
         {s.health.production && s.health.storage !== "redis" && <p className="rounded-lg border border-blood bg-blood-deep/60 p-3 text-sm">No database connected. Nothing will be saved.</p>}
-        {!s.health.paymentDetails && <p className="rounded-lg border border-tape/50 bg-tape/10 p-3 text-sm">Add PAYMENT_UPI_ID (and optionally CONTACT_WHATSAPP) in Vercel so hosts see how to pay you.</p>}
+        {!s.health.razorpay && <p className="rounded-lg border border-tape/50 bg-tape/10 p-3 text-sm">Razorpay isn&apos;t connected, so hosts are told to pay you by UPI and you activate events by hand. Add RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET in Vercel to switch on automatic payments.</p>}
+        {s.health.razorpay && !s.health.webhook && <p className="rounded-lg border border-tape/50 bg-tape/10 p-3 text-sm">Razorpay is on. Add the webhook (RAZORPAY_WEBHOOK_SECRET) too, so events still activate if a host closes the tab mid-payment.</p>}
         <section className="flex flex-wrap items-end justify-between gap-4">
           <h1 className="wordmark text-3xl text-cream">Owner console</h1>
           <div className="grid grid-cols-4 gap-2 text-center">
@@ -87,6 +89,33 @@ export function OwnerConsole() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section>
+          <h2 className="wordmark mb-3 text-xl text-cream">Payments</h2>
+          <div className="card overflow-x-auto">
+            {s.payments.length === 0 ? (
+              <p className="p-4 text-sm text-fog">No online payments yet.</p>
+            ) : (
+              <table className="w-full text-left text-sm">
+                <thead className="label !text-[0.6rem]">
+                  <tr><th className="p-3">When</th><th className="p-3">Event</th><th className="p-3">Host</th><th className="p-3">Amount</th><th className="p-3">Razorpay ID</th><th className="p-3">Status</th></tr>
+                </thead>
+                <tbody className="divide-y divide-cream/10 text-bone">
+                  {s.payments.map((p) => (
+                    <tr key={p.paymentId + p.at}>
+                      <td className="p-3 whitespace-nowrap">{new Date(p.at).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</td>
+                      <td className="p-3">{p.eventName}</td>
+                      <td className="p-3">{hostName(p.hostId)}</td>
+                      <td className="p-3 font-display font-extrabold text-tape">{rupees(p.amount)}</td>
+                      <td className="p-3 font-mono text-xs">{p.paymentId}</td>
+                      <td className="p-3">{p.ok ? <span className="pill pill-easy">Activated</span> : <span className="pill pill-hard" title={p.note}>Check · {p.note}</span>}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            )}
+          </div>
         </section>
 
         <section>
