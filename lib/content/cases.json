@@ -1,0 +1,603 @@
+[
+ {
+  "id": "last-over",
+  "era": "1983",
+  "setting": "Bombay chawl, World Cup final night",
+  "place": "Bombay",
+  "number": "01",
+  "title": "The Last Over",
+  "difficulty": "Easy",
+  "when": "Bombay · Saturday, 25 June 1983",
+  "teaser": "The whole chawl is crowded round one TV for the World Cup final. When India wins, the landlord is found dead in his office.",
+  "suspects": [
+   {
+    "name": "Usha Patil",
+    "age": 41,
+    "role": "widow"
+   },
+   {
+    "name": "Raju Kamble",
+    "age": 34,
+    "role": "mill worker"
+   },
+   {
+    "name": "Hari Nair",
+    "age": 46,
+    "role": "radio repairman"
+   },
+   {
+    "name": "Vinod Khandelwal",
+    "age": 29,
+    "role": "Damodar's nephew and only heir"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "The Briefing",
+    "kicker": "Case file",
+    "whatsNew": "The landlord is dead. Four tenants had reasons to hate him. The power went out for 16 minutes during the match.",
+    "body": "- **Victim:** Damodar Khandelwal, 58 — owner of Sitaram Chawl, Girgaon, and the lane's moneylender\n- **Found:** 11:40 PM, in his ground-floor office (Room 1), by his nephew\n- **Cause of death:** a blow to the head with a heavy object\n- **Weapon found:** the chawl kids' cricket bat, painted \"SITARAM XI\", under his desk\n- **Estimated time of death:** 9:30 PM–10:30 PM\n\nOn the night India played the World Cup final, Sitaram Chawl squeezed into Usha Patil's room on the first floor — the only room with a TV. Forty people, one screen, a hundred cups of chai.\n\nDamodar did not join them. He sat downstairs with his ledger and his parrot, Mithu, as he did every night. That week he had served notices: the chawl was being sold to a builder, and everyone would have to leave.\n\nWhen India won, the lane exploded with firecrackers. At 11:40 PM his nephew Vinod found him dead at his desk. Mithu was screeching in his cage. One page had been torn out of the ledger.\n\n**Easter eggs:** This case file hides three easter eggs. Each one, on its own, points to the killer. Find all three and you'll know who did it — but HQ only accepts a verdict backed by evidence.\n\n## The Suspects\n\n**Usha Patil, 41 — widow, runs a tiffin service from Room 12 (first floor).** Owns the TV. Three months behind on rent and served an eviction notice on Monday. *Says:* \"I was serving chai to forty people all night. Ask anyone.\"\n\n**Raju Kamble, 34 — mill worker, out of work since the mill strike.** Owes Damodar Rs. 800 and was publicly shamed for it last week. *Says:* \"I was on the terrace fixing the TV antenna with the kids.\"\n\n**Hari Nair, 46 — radio repairman, Shop 2 (ground floor, next to Damodar's office).** Has fixed every transistor in Girgaon for 22 years; the kids call him \"Volume Bhaiyya\" because he always turns the radio up. Writes his repair tags in green ink. *Says:* \"I sat in front of Usha-tai's TV for the whole match. I didn't move.\"\n\n**Vinod Khandelwal, 29 — Damodar's nephew and only heir.** Gambles; owes his uncle money. Found the body. *Says:* \"I was at Café Shirin, placing bets on the match. I came back at 11:40 and found him.\"\n\n## Initial Timeline\n\n| Time | What happened |\n| --- | --- |\n| 3:00 PM | The chawl gathers in Room 12 as the final begins. |\n| 9:05 PM | Damodar is heard shouting in the ground-floor corridor: \"Not one paisa back! The builder signs on Monday!\" |\n| 9:20 PM | Vinod leaves for Café Shirin. |\n| 9:42 PM | Power cut across the whole lane. The TV goes dark. |\n| 9:50 PM | A huge roar goes up from transistor radios all over the lane: a big West Indies wicket has fallen. |\n| 9:58 PM | Power returns. |\n| 10:10 PM | Hari walks into Room 12 handing out fresh batteries \"for everyone's transistors\". |\n| 11:15 PM | India win. Firecrackers all down the lane. |\n| 11:40 PM | Vinod finds Damodar dead. |\n\n## Your Assignment\n\n- Who killed Damodar Khandelwal?\n- Why?\n- When did it happen, and how did the killer slip away unnoticed?\n- What was on the torn ledger page?"
+   },
+   {
+    "title": "Hisaab (The Ledger)",
+    "kicker": "Envelope 1",
+    "whatsNew": "Everyone owed Damodar something. But the torn-out page was about deposits, not debts.",
+    "body": "Damodar's red ledger records every rupee in the chawl:\n\n- Raju Kamble — Rs. 800 owed, \"overdue, shamed him, still nothing\".\n- Usha Patil — three months' rent owed, \"eviction notice served\".\n- Vinod — \"IOUs from my own nephew: Rs. 22,000. Enough.\"\n\nThe torn page sat between \"Rents\" and \"Builder\". The page before it ends with a heading: **\"Pagdi deposits — Shops 1 to 3.\"** A pagdi is the large deposit a tenant pays to take a shop, returned when they leave.\n\nIn the margin, in Damodar's hand: *\"Builder signs Monday. All pagdi forfeited. Shop 2 will shout the loudest.\"*\n\nA builder's letter in the drawer confirms it: vacant possession of all rooms and shops by 30 July 1983. No mention of refunds."
+   },
+   {
+    "title": "Andhera (The Power Cut)",
+    "kicker": "Envelope 2",
+    "whatsNew": "For 16 minutes nobody could see anybody. Three alibis hold up. One doesn't.",
+    "body": "The lane was dark from 9:42 PM to 9:58 PM. Investigators checked where everyone was:\n\n- **Usha:** Two neighbours say she lit lanterns and moved around Room 12 with a matchbox the whole time, calling out names so people wouldn't trip. Her voice was heard throughout.\n- **Raju:** Six children confirm he was on the terrace, holding the antenna and shouting \"Is it back? Is it back?\" The only staircase down passes Room 12, where people were sitting on the steps.\n- **Vinod:** The bookie at Café Shirin has two betting slips in Vinod's name, stamped 9:45 PM and 10:00 PM. The café is a 12-minute walk away.\n- **Hari:** Says he sat in front of the TV in Room 12 throughout. Usha says the room was \"packed and pitch dark — I couldn't tell you who was where\".\n\nThe paan-seller at the lane corner, Manohar, adds: \"During the cut, a transistor was blaring commentary from the ground-floor corridor, full volume. Loudest radio in the lane.\""
+   },
+   {
+    "title": "Radio (Heard, Not Seen)",
+    "kicker": "Envelope 3",
+    "whatsNew": "One suspect describes something no one in the chawl could have seen.",
+    "body": "Asked about the best moment of the night, each suspect answered:\n\n- **Usha:** \"When the power came back and the wicket replay came on — everyone screamed again.\"\n- **Raju:** \"I heard the big wicket on a kid's transistor, up on the terrace.\"\n- **Vinod:** \"The bookie's radio, at 9:50. I lost a bet on that wicket.\"\n- **Hari:** \"Ten to ten. I saw that wicket fall with my own eyes on Usha-tai's TV. Best moment of my life.\"\n\nAt ten to ten, the TV in Room 12 was dark. Every TV in the lane was.\n\nVinod adds one more thing. When he found the body, Mithu the parrot was screeching the same two words over and over: **\"Volume! Volume!\"** Mithu had never said it before."
+   },
+   {
+    "title": "Imprint (The Bat)",
+    "kicker": "Envelope 4",
+    "whatsNew": "The bat, the missing page and a washed kurta all lead to the same shop.",
+    "body": "- The bat's handle grip is smeared with sticky amber resin. It is **rosin flux**, used when soldering radio wires. No one else in the chawl solders.\n- Inside a solder tin in Shop 2, police find a scorched scrap of ledger paper: *\"Shop 2 — Hari Nair — pagdi Rs. 15,000 received, 1961.\"*\n- A neighbour saw Hari's white kurta hanging wet outside Shop 2 at 10:05 PM. It hadn't rained.\n- A green-ink note was found in Damodar's drawer, unsigned, delivered that morning: *\"Return what is mine or you will regret it.\"*\n\nHari says he never went into Damodar's office that night."
+   }
+  ],
+  "key": {
+   "killer": "Hari Nair",
+   "whatHappened": "At 9:05 PM Damodar told Hari in the corridor that his Rs. 15,000 pagdi — 22 years of savings — would not be returned and his shop would be demolished. When the power failed at 9:42 PM, Hari left his transistor blaring in the corridor to cover any noise, went into Room 1, argued again and struck Damodar with the kids' bat that leaned outside. He tore out the pagdi page (his only proof Damodar owed him) and tried to burn it in his solder tin. He washed blood off his kurta, then walked into Room 12 at 10:10 PM handing out batteries to look as if he'd been around all along. His mistake: claiming he *saw* the 9:50 wicket on a TV that was off.",
+   "motives": [
+    "Revenge for being publicly shamed",
+    "To inherit the chawl",
+    "To wipe out a debt he couldn't repay",
+    "To get back his Rs. 15,000 pagdi and stop his shop being demolished"
+   ],
+   "correctMotive": 3,
+   "proving": [
+    "Hari's false \"I saw it on TV\" statement",
+    "Rosin flux on the bat grip",
+    "The scorched pagdi page in his solder tin",
+    "The transistor blaring from the corridor during the cut",
+    "The washed kurta"
+   ],
+   "decoys": [
+    "Vinod's IOUs in the ledger",
+    "Raju's overdue Rs. 800 debt",
+    "Usha's eviction notice",
+    "The builder's letter"
+   ],
+   "redHerrings": "Vinod (heir, debts) is cleared by the bookie's stamped slips. Raju (debt, shame) is cleared by six children on the terrace. Usha (eviction) is cleared by her voice and lanterns moving through Room 12 all through the cut.",
+   "eggs": [
+    "The four envelope titles — **H**isaab, **A**ndhera, **R**adio, **I**mprint — spell **HARI**.",
+    "Mithu screeches \"Volume! Volume!\" — the kids' name for Hari is Volume Bhaiyya.",
+    "Hari writes repair tags in **green ink**; the threatening note is in green ink."
+   ]
+  }
+ },
+ {
+  "id": "sangeet",
+  "era": "Present day",
+  "setting": "Jaipur haveli wedding",
+  "place": "Jaipur",
+  "number": "02",
+  "title": "Murder at the Sangeet",
+  "difficulty": "Easy",
+  "when": "Jaipur · a Saturday in December, present day",
+  "teaser": "Three hundred guests, one livestream, and the groom's uncle missing his own toast.",
+  "suspects": [
+   {
+    "name": "Sunny Arora",
+    "age": 27,
+    "role": "the DJ"
+   },
+   {
+    "name": "Pinky (Priyanka) Agarwal",
+    "age": 24,
+    "role": "the groom's cousin"
+   },
+   {
+    "name": "Mahesh Gupta",
+    "age": 58,
+    "role": "the bride's father"
+   },
+   {
+    "name": "Ritu Bansal",
+    "age": 34,
+    "role": "the wedding planner"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "The Briefing",
+    "kicker": "Case file",
+    "whatsNew": "The family treasurer is dead in the mirror room, the bride's necklace is missing, and he had promised a \"big announcement\" at his toast.",
+    "body": "- **Victim:** Rajendra \"Raju Chacha\" Agarwal, 56 — the groom's uncle, family jeweller, and the man paying every wedding vendor\n- **Found:** 9:40 PM, in the Sheesh Mahal (mirror room) on the haveli's terrace\n- **Cause of death:** a blow to the head\n- **Weapon found:** a heavy brass Ganesh idol, a wedding gift, lying beside him\n- **Estimated time of death:** 9:05 PM–9:35 PM\n- **Missing:** the bride's heirloom kundan necklace, kept in Chacha's jewellery box\n\nHaveli Rang Mahal was glowing for the sangeet of Kabir Agarwal and Ananya Gupta. The whole night was livestreamed for relatives abroad.\n\nRaju Chacha controlled the family's money and every vendor payment. At 8:50 PM he messaged the family group: *\"Big announcement at my toast tonight.\"* The message ended with three emojis: a ring, a clipboard and a red cross.\n\nHe went up to the terrace at 9:05 PM to fetch the necklace for the bride's entry. He never came back down for his 9:30 PM toast. At 9:40 PM his niece found him dead among the mirrors.\n\n**Easter eggs:** This case file hides three easter eggs. Each one, on its own, points to the killer. Find all three and you'll know who did it — but HQ only accepts a verdict backed by evidence.\n\n## The Suspects\n\n**Sunny Arora, 27 — the DJ.** Chacha refused to pay his last ₹40,000 and called him \"a man with a laptop\". *Says:* \"I never left my booth. Watch the stream.\"\n\n**Pinky (Priyanka) Agarwal, 24 — the groom's cousin, Chacha's niece.** Begged to wear the kundan necklace for her solo dance; Chacha refused. She found the body. *Says:* \"I was getting ready in the bridal room. I went up to call him for the toast.\"\n\n**Mahesh Gupta, 58 — the bride's father.** Argued loudly with Chacha at 8:30 PM over the catering bill. *Says:* \"I was on stage for the family dance. Three hundred people saw me.\"\n\n**Ritu Bansal, 34 — the wedding planner (\"Shaadi by Ritu\").** Booked every vendor and sent every invoice to Chacha. Her team tags every key with a pink glittery label. *Says:* \"I was backstage running cues all night. I fired the confetti cannons at 9:21 — it's on the livestream.\"\n\n## Initial Timeline\n\n| Time | What happened |\n| --- | --- |\n| 7:00 PM | Sangeet begins in the courtyard; the livestream starts. |\n| 8:30 PM | Chacha and Mahesh argue over the catering bill. |\n| 8:50 PM | Chacha posts \"Big announcement at my toast tonight\" to the family group. |\n| 9:05 PM | Chacha goes up to the terrace to fetch the necklace. |\n| 9:10 PM | The planner calls the whole family on stage for the big family dance. |\n| 9:21 PM | Confetti cannons fire on the chorus. |\n| 9:30 PM | Toast time. Chacha is missing. |\n| 9:40 PM | Pinky finds him in the Sheesh Mahal. |\n\n## Your Assignment\n\n- Who killed Raju Chacha?\n- What was his \"big announcement\"?\n- How did the killer appear to be in two places at once?\n- Where did the necklace go?"
+   },
+   {
+    "title": "Receipts",
+    "kicker": "Envelope 1",
+    "whatsNew": "Chacha had found ₹11.4 lakh of fake vendor bills. His announcement was going to name who sent them.",
+    "body": "In Chacha's leather folder, investigators find every wedding invoice with his notes in red pen:\n\n- Gulmohar Décor, Starlite Lighting and Royal Tent House were all paid into **the same bank account**.\n- All three list the same contact number — the office line of Shaadi by Ritu.\n- Total overbilled: **₹11.4 lakh**.\n- His note on the last page: *\"Planner's vendors = planner's pocket. Say it at the toast, in front of everyone. No more quiet deals.\"*\n\nAlso in the folder: the DJ's unpaid ₹40,000 bill (\"too much for pressing play\") and a caterer quote circled during the argument with Mahesh (\"I'll pay, not him\")."
+   },
+   {
+    "title": "Itinerary (The Cue Sheet)",
+    "kicker": "Envelope 2",
+    "whatsNew": "The confetti alibi was fired by someone else. And the livestream has a 26-minute gap for one suspect.",
+    "body": "Ritu's printed cue sheet reads: *\"9:21 — confetti cannons — RITU (manual).\"*\n\nThe livestream footage shows:\n\n- **Mahesh** on stage dancing from 9:10 PM to 9:28 PM, never out of frame.\n- **Sunny** in the DJ booth throughout.\n- **Ritu** with her headset at 9:08 PM — then not seen again until 9:34 PM, now in a black staff kurta instead of her pink saree.\n\nSunny adds: \"At nine, Ritu handed me the cannon remote. She said, 'If I'm not back by the chorus, you fire it.' She wasn't back. So I fired it at 9:21.\"\n\n**Pinky** was in the bridal room from 8:55 PM to 9:38 PM. The mehendi artist and three cousins confirm it; their photos are time-stamped."
+   },
+   {
+    "title": "Terrace",
+    "kicker": "Envelope 3",
+    "whatsNew": "The necklace mystery is solved — and it isn't the murder. The key to the mirror room points elsewhere.",
+    "body": "- **The necklace:** Pinky confesses she slipped it from Chacha's box at 8:45 PM to take photos in it, meaning to return it before the toast. She hands it over, crying. It has nothing on it but her perfume.\n- **The key:** The Sheesh Mahal key was signed out of the haveli's key register at 9:06 PM. The entry is just one letter: **\"R\"**. The key was found back in its slot with a pink glitter tag.\n- **A guest's selfie video,** filmed on the terrace staircase at 9:14 PM, catches a pink saree and a headset wire hurrying up the stairs in the background."
+   },
+   {
+    "title": "Unsaid (The Toast)",
+    "kicker": "Envelope 4",
+    "whatsNew": "The toast he never gave, and the saree someone hid.",
+    "body": "- Chacha's toast card, found in his kurta pocket: *\"Before we celebrate, the family should know where ₹11 lakh of our money went.\"*\n- The base of the brass Ganesh idol is dusted with **pink glitter**, the same glitter used on the planner's key tags.\n- In a décor storage trunk, police find a pink saree rolled up tight. There are bloodstains on the pallu.\n- Ritu told her team at 9:34 PM that she'd \"spilled chai\" and changed into staff black.\n\nRitu says she never went up to the terrace."
+   }
+  ],
+  "key": {
+   "killer": "Ritu Bansal",
+   "whatHappened": "Ritu knew Chacha had uncovered her three fake vendor companies. When he went up to the terrace at 9:05 PM, she handed the cannon remote to the DJ to keep her cue covered, signed out the mirror-room key as \"R\", and followed him. She begged him not to announce it; he refused, and she struck him with the brass Ganesh. She rolled up her bloodied saree in a décor trunk, changed into staff black and reappeared at 9:34 PM claiming she'd been backstage all along.",
+   "motives": [
+    "To steal the bride's kundan necklace",
+    "Revenge for a public insult over the catering bill",
+    "Anger over an unpaid DJ fee",
+    "To stop him exposing ₹11.4 lakh of fake vendor invoices"
+   ],
+   "correctMotive": 3,
+   "proving": [
+    "The three vendors paid into one account",
+    "The DJ firing the cannons",
+    "Her 26 minutes off the livestream",
+    "The \"R\" key entry and pink tag",
+    "Glitter on the idol",
+    "The bloodied saree"
+   ],
+   "decoys": [
+    "Pinky taking the necklace",
+    "The DJ's unpaid Rs. 40,000 bill",
+    "Mahesh's argument over catering",
+    "Chacha's emoji message"
+   ],
+   "redHerrings": "Pinky took the necklace, but she was in the bridal room the whole time. Sunny and Mahesh are on the livestream throughout the murder window.",
+   "eggs": [
+    "The four envelope titles — **R**eceipts, **I**tinerary, **T**errace, **U**nsaid — spell **RITU**.",
+    "Chacha's emojis: a ring (the wedding), a **clipboard** (the planner) and a red cross (stop her).",
+    "The key register entry is a single letter, **\"R\"**, and the key comes back on the planner's pink glitter tag."
+   ]
+  }
+ },
+ {
+  "id": "frontier-mail",
+  "era": "1936",
+  "setting": "Overnight train, Bombay to Delhi",
+  "place": "Frontier Mail",
+  "number": "03",
+  "title": "Frontier Mail, Coach F",
+  "difficulty": "Medium",
+  "when": "Overnight, Bombay to Delhi · November 1936",
+  "teaser": "A cotton king is found dead in a coupe bolted from the inside. A tea-seller swears he served him alive, two hours after he died.",
+  "suspects": [
+   {
+    "name": "Kamini Kothari",
+    "age": 32,
+    "role": "the Seth's second wife"
+   },
+   {
+    "name": "Prakash Iyer",
+    "age": 38,
+    "role": "private secretary"
+   },
+   {
+    "name": "Anand Bhatnagar",
+    "age": 29,
+    "role": "the Seth's young lawyer"
+   },
+   {
+    "name": "Professor Dinanath Saxena",
+    "age": 55,
+    "role": "retired history professor"
+   },
+   {
+    "name": "Gopal Yadav",
+    "age": 26,
+    "role": "dining-car bearer"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "The Briefing",
+    "kicker": "Case file",
+    "whatsNew": "A bolted first-class coupe, a missing sealed envelope, and a \"sighting\" that makes the time of death look later than it was.",
+    "body": "- **Victim:** Seth Nandlal Kothari, 61 — owner of Kothari Cotton Mills, Bombay\n- **Found:** 4:20 AM at Ratlam, inside Coupe A, First Class Coach F\n- **Cause of death:** a blow to the head\n- **Weapon:** his own silver-topped walking cane\n- **Doctor's estimate (at Ratlam):** between 11:00 PM and 1:00 AM\n- **Missing:** a sealed envelope he was carrying to his solicitor in Delhi\n\nThe Frontier Mail left Bombay Central at 6:30 PM. Seth Kothari travelled with his household in Coach F: four coupes joined by a corridor. Coupes A and B share a small lavatory with a door into each.\n\nThe Seth told his bearer not to disturb him until Ratlam. At 4:10 AM the bearer knocked with tea and got no answer. The corridor door was bolted from inside. When it was forced at 4:20 AM, the Seth was dead and his briefcase lay open and empty.\n\nAt dinner that night, offered coffee by the bearer, the Seth had laughed: *\"Coffee is for clerks. Bring me tea.\"*\n\n**Easter eggs:** This case file hides three easter eggs. Each one, on its own, points to the killer. Find all three and you'll know who did it — but HQ only accepts a verdict backed by evidence.\n\n## The Suspects\n\n**Kamini Kothari, 32 — the Seth's second wife, Coupe C.** Rumour says the sealed envelope was a new will that cuts her out. *Says:* \"I was in my coupe, alone, all night.\"\n\n**Prakash Iyer, 38 — private secretary, Coupe B.** Nine years with the Seth; handles his letters, contracts and seal. Tall and lean, the same build as his employer. Never without his flask of filter coffee. *Says:* \"I went to sleep at 10:40. From 12:30 to 2 I played cards in the dining car.\"\n\n**Anand Bhatnagar, 29 — the Seth's young lawyer, Coupe D.** Shares Coupe D with the Professor. Seen whispering with Kamini at dinner. *Says:* \"I was reading until the card game at 12:30.\"\n\n**Professor Dinanath Saxena, 55 — retired history professor, Coupe D.** Travels with a locked tin trunk he won't let anyone touch. Argued with the Seth about \"men who profit from the Empire\". *Says:* \"I read in my berth, then joined the cards.\"\n\n**Gopal Yadav, 26 — dining-car bearer.** Served the Seth dinner. The Seth's silver cigarette case has gone missing. *Says:* \"I was washing up in the pantry until one.\"\n\n## Initial Timeline\n\n| Time | What happened |\n| --- | --- |\n| 6:30 PM | Frontier Mail departs Bombay Central. |\n| 8:00 PM | Dinner. The Seth refuses coffee: \"Coffee is for clerks.\" |\n| 9:15 PM | The Seth retires to Coupe A. |\n| 10:10 PM | Surat. The Seth sends a telegram from the station office. |\n| 10:40 PM | Prakash tells the bearer he's going to sleep. |\n| 12:20 AM | Baroda. A tea-seller serves \"the Seth\" at the window of Coupe A. |\n| 12:30 AM | Card game starts in the dining car: Prakash, Anand, the Professor. |\n| 2:00 AM | Card game ends. |\n| 4:10 AM | Ratlam. No answer from Coupe A. |\n| 4:20 AM | The door is forced. The Seth is dead. |\n\n## Your Assignment\n\n- Who killed Seth Kothari, and when did he really die?\n- What was in the sealed envelope?\n- Who was the man at the window at Baroda?\n- How did the killer leave a coupe bolted from inside?"
+   },
+   {
+    "title": "The Sealed Envelope",
+    "kicker": "Envelope 1",
+    "whatsNew": "The envelope wasn't a will. It was evidence of forgery, and the Seth didn't trust someone close to him.",
+    "body": "The Seth's letter-book holds a pressed carbon copy of the letter he sealed in the envelope:\n\n> \"Enclosed are three cotton contracts bearing my signature. I never signed them. Losses of Rs. 2 lakh have been hidden in my books. The forger is someone in my own office. I will name him to you in person.\"\n\nThe telegraph office at Surat confirms his 10:12 PM telegram to his solicitor:\n\n> \"ARRIVING DELHI TUESDAY STOP TRUST NO ONE WHO HOLDS MY PEN STOP\"\n\nFolded inside the letter-book is a clipping from the *Bombay Herald*, two weeks old:\n\n> In a scandal shaking the cotton exchange, three mills have reported contracts signed in their owners' names without their knowledge.\n>\n> Yesterday, brokers confirmed that the forged contracts were all placed through trusted office staff.\n>\n> Experts say the forger must have had daily access to the owners' seals and signatures.\n>\n> Rumours say a fourth mill owner is preparing to go to the police."
+   },
+   {
+    "title": "The Man at Baroda",
+    "kicker": "Envelope 2",
+    "whatsNew": "The \"Seth\" seen alive at Baroda didn't behave like the Seth at all.",
+    "body": "The Baroda tea-seller, Ismail, remembers the first-class window clearly:\n\n- \"A big man in a grey Kashmiri shawl and a karakul cap. He kept his face back in the shadow. The platform lamp by that coach was broken.\"\n- \"He didn't want tea. He asked for *kaapi*, the way the Madras gentlemen say it.\"\n- \"He paid with a shiny new coin. His fingers were stained dark blue, like a clerk's.\"\n\nThe Seth's grey shawl and cap were found folded on his berth. The shawl has a fresh coffee stain near the collar.\n\nHis bearer says the Seth never drank coffee in nine years of service."
+   },
+   {
+    "title": "Five Passengers, Five Secrets",
+    "kicker": "Envelope 3",
+    "whatsNew": "Four suspects were hiding something. Only one secret is murder.",
+    "body": "- **Kamini and Anand:** A love letter from Anand is found in Kamini's handbag. They admit they sat together in Coupe C from 10:45 PM until 12:15 AM, and that she planned to leave the Seth. The bearer saw Anand leave Coupe C at 12:15 AM.\n- **The Professor:** His locked trunk holds banned pamphlets he was carrying to Delhi. The ticket examiner checked his ticket in Coupe D at 11:40 PM; he was in his pyjamas with a book.\n- **Gopal:** The Seth's silver cigarette case is found in his pantry locker. He admits he pocketed it at dinner. Two cooks confirm he washed dishes from 10:30 PM to 1:00 AM.\n- **Prakash:** Says he was asleep in Coupe B from 10:40 PM to 12:25 AM. No one saw him. Coupe B shares a lavatory with Coupe A."
+   },
+   {
+    "title": "The Cane and the Ink",
+    "kicker": "Envelope 4",
+    "whatsNew": "The physical evidence closes the locked-room trick.",
+    "body": "- The silver knob of the cane is smudged with **blue-black fountain-pen ink**, along with the Seth's blood.\n- Prakash's fountain pen leaks. His fingertips are stained the same blue-black.\n- The lavatory door on Coupe A's side was found **unbolted**. The bolt on Coupe B's side was shut.\n- A scrap of envelope is caught in the lavatory window shutter. On it, in the Seth's hand: *\"…ged signatures — P.I.\"*\n\nPrakash says the ink is from writing the Seth's letters all evening."
+   }
+  ],
+  "key": {
+   "killer": "Prakash Iyer",
+   "whatHappened": "Prakash had forged the Seth's signature on cotton contracts and hidden Rs. 2 lakh of losses. When he learned the Seth was taking proof to Delhi, he acted. Around 11:30 PM, he slipped through the shared lavatory into Coupe A and struck the Seth with his cane. He took the envelope and tore it up, but one scrap stuck in the lavatory shutter. At Baroda he put on the Seth's shawl and cap and bought a drink at the window to fake a sighting after midnight. Then he returned through the lavatory, bolting his own side, and went to the dining car at 12:30 AM to build an alibi. His habit gave him away: he asked for coffee.",
+   "motives": [
+    "To inherit the mill before a new will",
+    "To hide a theft from the dining car",
+    "Anger over a political argument at dinner",
+    "To stop the Seth exposing his forged contracts",
+    "To be free to marry Kamini"
+   ],
+   "correctMotive": 3,
+   "proving": [
+    "The letter-book copy naming a forger in his office",
+    "The \"kaapi\" and ink-stained fingers at Baroda",
+    "The coffee stain on the shawl",
+    "Ink on the cane",
+    "The lavatory bolts",
+    "The \"P.I.\" scrap"
+   ],
+   "decoys": [
+    "The love letter in Kamini's handbag",
+    "The pamphlets in the Professor's trunk",
+    "The silver cigarette case in Gopal's locker",
+    "The rumoured new will"
+   ],
+   "redHerrings": "Kamini and Anand were together (an affair, not a murder). The Professor's trunk is political, and the ticket examiner places him in Coupe D. Gopal is a thief, but the cooks place him in the pantry.",
+   "eggs": [
+    "The four paragraphs of the *Bombay Herald* clipping begin **I**n, **Y**esterday, **E**xperts, **R**umours — spelling **IYER**.",
+    "The telegram: \"Trust no one who holds my pen\" — the secretary holds his pen.",
+    "\"Coffee is for clerks\" — and the clerk is the only suspect who carries filter coffee."
+   ]
+  }
+ },
+ {
+  "id": "byte-me",
+  "era": "1999",
+  "setting": "Bengaluru cyber café, Y2K night",
+  "place": "Bengaluru",
+  "number": "04",
+  "title": "Countdown at Byte Me",
+  "difficulty": "Medium",
+  "when": "Bengaluru · Friday, 31 December 1999",
+  "teaser": "The whole café counted down to the year 2000 together. Midnight came twice that night, and the owner died at the second one.",
+  "suspects": [
+   {
+    "name": "Lavanya Iyengar",
+    "age": 31,
+    "role": "co-owner"
+   },
+   {
+    "name": "Kunal Bhatia",
+    "age": 28,
+    "role": "dot-com founder"
+   },
+   {
+    "name": "Farhan Sheikh",
+    "age": 19,
+    "role": "a regular gamer"
+   },
+   {
+    "name": "Pooja Menon",
+    "age": 26,
+    "role": "Deepak's ex-girlfriend"
+   },
+   {
+    "name": "Rakesh \"Rocky\" Shetty",
+    "age": 24,
+    "role": "the café's technician"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "The Briefing",
+    "kicker": "Case file",
+    "whatsNew": "The café owner is dead in the server room after the countdown. Every suspect says they were at the countdown — and the photo agrees.",
+    "body": "- **Victim:** Deepak Nambiar, 33 — owner of Byte Me Cyber Café, Koramangala\n- **Found:** 12:20 AM (by the café wall clock), in the back server room, by his co-owner\n- **Cause of death:** a blow to the head\n- **Weapon:** the café's heavy LAN-gaming trophy\n- **Missing:** a floppy disk Deepak had locked in the cash drawer that afternoon\n\nByte Me was the busiest cyber café in Koramangala: twelve PCs, one noisy dial-up line, chai at Rs. 5 and browsing at Rs. 30 an hour. Its five main PCs were named by the technician after old cinema halls: **Raja, Om, Chandni, Kesari and Yamuna**, in that order from the door.\n\nOn New Year's Eve 1999, Deepak threw a \"Y2K LAN party\". At midnight by the café's big wall clock, everyone counted down and a webcam on PC-1 snapped a picture of the crowd. Then they spilled into the street to burst crackers.\n\nDeepak missed the countdown. He'd gone to the server room \"to watch the computers survive the millennium bug\". Twenty minutes later his co-owner found him dead.\n\n**Easter eggs:** This case file hides three easter eggs. Each one, on its own, points to the killer. Find all three and you'll know who did it — but HQ only accepts a verdict backed by evidence.\n\n## The Suspects\n\n**Lavanya Iyengar, 31 — co-owner.** Wanted to sell the café to a dot-com startup. Deepak refused. *Says:* \"I was at the countdown, then outside. I went back in at 12:20 to look for him.\"\n\n**Kunal Bhatia, 28 — dot-com founder.** Arrived at 11:45 PM with champagne and an offer to buy Byte Me for his startup's office. *Says:* \"I'm in the photo. Then I was in the street popping the bottle.\"\n\n**Farhan Sheikh, 19 — a regular gamer.** Owes Rs. 3,400 in unpaid hours. Deepak banned him at 11:20 PM. *Says:* \"I left angry and went to my friend's terrace party in Ejipura.\"\n\n**Pooja Menon, 26 — Deepak's ex-girlfriend.** Chats online at the café every night. Argued with Deepak at 10:30 PM, accusing him of reading her chats. *Says:* \"I was at the countdown and outside after.\"\n\n**Rakesh \"Rocky\" Shetty, 24 — the café's technician.** Keeps every PC running. Spent the afternoon on a \"Y2K test\" of every machine. The only person at the party wearing a wristwatch. *Says:* \"I'm in the countdown photo. After that I was outside bursting crackers with everyone.\"\n\n## Initial Timeline (times by the café wall clock and PC clocks)\n\n| Café time | What happened |\n| --- | --- |\n| 3:00 PM | Rocky runs a \"Y2K test\" on every PC and the wall clock. |\n| 8:00 PM | The LAN party starts. |\n| 10:30 PM | Pooja and Deepak argue. |\n| 11:20 PM | Deepak bans Farhan, who leaves shouting. |\n| 11:45 PM | Kunal arrives with champagne. |\n| 11:58 PM | Deepak types his last chat message, then walks to the server room. |\n| 12:00 AM | Countdown at the wall clock. The webcam snaps the crowd. |\n| 12:02 AM | Everyone goes out to the street. |\n| 12:20 AM | Lavanya finds Deepak dead. |\n\n## Your Assignment\n\n- Who killed Deepak Nambiar, and at what *real* time?\n- What was on the missing floppy disk?\n- Why does everyone's alibi depend on a clock?\n- Which suspects are hiding something else?"
+   },
+   {
+    "title": "The Server Room",
+    "kicker": "Envelope 1",
+    "whatsNew": "Deepak had found something on a floppy disk and was going to the police. His last chat message is about a clock.",
+    "body": "- The cash drawer was forced. Deepak's note on the drawer's inside lid: *\"Disk = proof. Police on the 1st. Don't tell anyone till then.\"*\n- His chat client on PC-1 shows his last message, sent at 11:58 PM café time to a friend in Dubai: *\"brb — someone changed the wall clock?? it's 10 mins fast. sorting the disk thing first.\"*\n- His buddy list uses nicknames: Lavanya is \"Partner\", Pooja is \"Ex-Files\", Kunal is \"Moneybags\", Farhan is \"Free Rider\", Rocky is \"Clockwork\".\n- The trophy's base has a smear of grey paste on it."
+   },
+   {
+    "title": "Two Midnights",
+    "kicker": "Envelope 2",
+    "whatsNew": "The café's clocks were exactly 10 minutes fast. The countdown happened at 11:50 PM real time.",
+    "body": "- **The ISP's connection log** (kept on the internet company's own servers) records Byte Me's dial-up line dropping at **11:50:04 PM** real time. The café's own PC log records the same drop at **12:00:04 AM**.\n- **Rocky's Y2K checklist,** found on the server desk: *\"Clocks advanced +10 min for rollover test. Reset after midnight. — R.S.\"* None of the clocks had been reset.\n- **Mr. Shivanna, the baker next door,** sets his watch by the radio news every evening. \"I heard a crash through the back wall at exactly 12 o'clock. Firecrackers were going off all over the city at that very moment.\"\n\nThe whole city's midnight came ten minutes after Byte Me's."
+   },
+   {
+    "title": "Five Regulars, Four Secrets",
+    "kicker": "Envelope 3",
+    "whatsNew": "At real midnight, four people are accounted for. One isn't.",
+    "body": "A neighbour's camcorder filmed the street from 11:55 PM to 12:08 AM real time. Its date-and-time stamp was set by the shop that sold it.\n\n- **Kunal, Lavanya and Pooja** are all in the street at real midnight, cheering the city's fireworks. Kunal is spraying champagne.\n- **Rocky** is not in the footage at real midnight. At 12:06 AM he walks out of the café's side door, wiping his hands on his jeans.\n- **Farhan:** Eight friends and a photo roll from the Ejipura terrace place him there from 11:40 PM onwards.\n\nThe secrets they kept:\n\n- **Lavanya** had already signed a secret agreement with Kunal to sell her half of the café.\n- **Pooja** had been emailing Kunal, not Deepak. That's what the argument was about.\n- **Farhan** had been logging in on other customers' leftover sessions to play free.\n\nIn the webcam countdown photo, everyone looks up at the wall clock except one person: **Rocky is looking down at his wristwatch.**"
+   },
+   {
+    "title": "The Floppy",
+    "kicker": "Envelope 4",
+    "whatsNew": "The disk is found, and so is what was on it.",
+    "body": "- A floppy labelled **\"MIXTAPE 2000\"** is found in Rocky's backpack.\n- It holds a list of 312 customers' email passwords captured from café PCs, and drafts of blackmail emails to three customers.\n- The grey paste on the trophy base is **thermal paste**, used when fitting a processor fan. Rocky's toolkit holds a half-empty tube. Nobody else at Byte Me opens computers.\n- Rocky's left shirt cuff has a tiny spot of blood.\n\nRocky says Deepak gave him the disk to \"back up\"."
+   }
+  ],
+  "key": {
+   "killer": "Rakesh \"Rocky\" Shetty",
+   "whatHappened": "Rocky had planted software that captured customers' passwords and was using them for blackmail. Deepak found the floppy that afternoon and planned to go to the police on 1 January. Rocky set every café clock 10 minutes fast under cover of a \"Y2K test\". He made sure he was in the countdown photo at café midnight (really 11:50 PM). When the crowd went outside, he slipped back in, confronted Deepak in the server room and struck him with the trophy at real midnight, while the whole city's firecrackers covered the noise. He took the floppy and rejoined the street at 12:06 AM. He meant to reset the clocks later, but Lavanya found the body first.",
+   "motives": [
+    "Jealousy over Deepak's ex-girlfriend",
+    "To force the sale of the café to a startup",
+    "To steal the night's cash takings",
+    "Revenge for being banned over unpaid hours",
+    "To stop Deepak exposing his password-stealing and blackmail"
+   ],
+   "correctMotive": 4,
+   "proving": [
+    "The ISP log versus the café log (the 10-minute offset)",
+    "The \"+10 min\" Y2K checklist",
+    "The baker hearing the crash at real midnight",
+    "Rocky missing from the camcorder at real midnight",
+    "Thermal paste on the trophy",
+    "The MIXTAPE 2000 floppy"
+   ],
+   "decoys": [
+    "Lavanya's secret sale agreement",
+    "Pooja's emails to Kunal",
+    "Farhan's unpaid hours",
+    "Kunal's champagne and offer letter"
+   ],
+   "redHerrings": "Lavanya's secret sale, Pooja's emails to Kunal and Farhan's free gaming are all real secrets, but the camcorder and the terrace party clear all four at real midnight.",
+   "eggs": [
+    "The five PCs from the door — **R**aja, **O**m, **C**handni, **K**esari, **Y**amuna — spell **ROCKY**.",
+    "Deepak's buddy list calls Rocky **\"Clockwork\"**.",
+    "In the countdown photo, Rocky is the only one checking his **own watch**: he's the only person who knows the real time."
+   ]
+  }
+ },
+ {
+  "id": "last-mehfil",
+  "era": "1878",
+  "setting": "Lucknow, a night of music",
+  "place": "Lucknow",
+  "number": "05",
+  "title": "The Last Mehfil",
+  "difficulty": "Hard",
+  "when": "Lucknow · a monsoon night, August 1878",
+  "teaser": "The greatest sitar player in Awadh collapses in the middle of his final raga. Everyone blames the paan. The paan is innocent.",
+  "suspects": [
+   {
+    "name": "Gulnar Bai",
+    "age": 30,
+    "role": "celebrated singer of thumri and ghazal"
+   },
+   {
+    "name": "Pandit Shivnath Mishra",
+    "age": 45,
+    "role": "tabla player"
+   },
+   {
+    "name": "Bashir Ahmed",
+    "age": 22,
+    "role": "the Ustad's disciple"
+   },
+   {
+    "name": "Nawab Iqbal Hasan",
+    "age": 40,
+    "role": "the host"
+   },
+   {
+    "name": "Champa",
+    "age": 35,
+    "role": "the haveli's paan-maker"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "The Briefing",
+    "kicker": "Case file",
+    "whatsNew": "A maestro poisoned in front of forty guests. He ate, drank and touched many things that night. Only one of them killed him.",
+    "body": "- **Victim:** Ustad Rahmat Ali Khan, 52 — sitar maestro of the Kakori gharana\n- **Where:** the music hall of Nawab Iqbal Hasan's haveli, Lucknow\n- **Collapsed:** 1:10 AM, during the last raga of the night\n- **Died:** 1:40 AM\n- **Cause of death:** poisoning, says the Nawab's hakim\n\nThe Ustad had promised the city that this mehfil would be special. Before the last raga, he said, he would name the heir to his gharana — the one who would receive his notebook of secret compositions.\n\nThe programme card, written out by the Ustad's household that afternoon, listed six ragas in an order the musicians whispered was \"strange\": **Bihag, Adana, Shree, Hameer, Iman, Rageshri.**\n\nAt the Ustad's own request, the evening opened with Gulnar Bai singing one of his old couplets, one he had never let anyone perform:\n\n> *It is never the cup, never the leaf, that a wise man should fear;*\n> *it is the hand that tunes his strings, that sits each night so near.*\n\nHe never named his heir. Halfway through the sixth raga his fingers stopped, and he fell forward over his sitar.\n\n**Easter eggs:** This case file hides three easter eggs. Each one, on its own, points to the killer. Find all three and you'll know who did it — but HQ only accepts a verdict backed by evidence.\n\n## The Suspects\n\n**Gulnar Bai, 30 — celebrated singer of thumri and ghazal.** The Ustad had refused to accompany her for three years. At 12:20 AM she offered him a glass of sherbet. *Says:* \"I sang, I listened, I grieved. That is all.\"\n\n**Pandit Shivnath Mishra, 45 — tabla player.** The Ustad's accompanist and rival; the two traded insults in the middle of performances. Sat at his side all night. *Says:* \"We fought with our hands on the drums, never with poison.\"\n\n**Bashir Ahmed, 22 — the Ustad's disciple.** Ten years at his feet. Tunes and restrings the Ustad's sitar before every performance and carries his box of mizrabs (the wire plectrums a sitarist wears on his finger). Everyone assumed Bashir would be named heir. *Says:* \"I sat behind my Ustad all night, as always. I would have died for him.\"\n\n**Nawab Iqbal Hasan, 40 — the host.** Owed the Ustad 2,000 rupees in unpaid fees. *Says:* \"A guest dying at my mehfil ruins me. Why would I want that?\"\n\n**Champa, 35 — the haveli's paan-maker.** Prepared and served every paan that night. *Says:* \"Forty guests ate from my tray. Not one other fell ill.\"\n\n## Initial Timeline\n\n| Time | What happened |\n| --- | --- |\n| 9:00 PM | Guests arrive in the rain. |\n| 9:30 PM | Gulnar Bai opens with the Ustad's couplet, then sings ghazals. |\n| 10:30 PM | The Ustad begins the first raga. |\n| 11:30 PM | Champa serves paan to every guest. The Ustad takes one. |\n| 12:20 AM | Gulnar Bai offers the Ustad sherbet. |\n| 12:40 AM | Short pause between ragas. Bashir hands the Ustad a fresh mizrab. |\n| 12:55 AM | The Ustad calls for water, complaining of a dry mouth. Pandit Shivnath pours it. |\n| 1:10 AM | The Ustad collapses during the sixth raga. |\n| 1:40 AM | He dies. |\n\n## Your Assignment\n\n- Who poisoned Ustad Rahmat Ali Khan?\n- What carried the poison, and when did he take it?\n- Whom was he going to name as heir?\n- Which suspects hid crimes that had nothing to do with the murder?"
+   },
+   {
+    "title": "The Hakim's Notes",
+    "kicker": "Envelope 1",
+    "whatsNew": "The poison was dhatura, and it was taken between 12:10 and 12:45 AM. The Ustad also left a coded message.",
+    "body": "Hakim Abdul Wahid's notes, written that night:\n\n- Wide, black pupils; flushed skin; a mouth so dry he could not swallow; raving before death. *\"Dhatura, without doubt.\"*\n- *\"Taken by mouth, dhatura shows itself in a quarter to three-quarters of an hour. The first sign, the dry mouth, came near 12:55. The poison went in between ten past twelve and a quarter to one.\"*\n\nIn the Ustad's pocket-diary, the last page reads: *\"If anything happens to me, the name is in the notes.\"* Below it he had drawn a square of letters, with the first five notes of the scale along the top and down the side, and then a line of notes:\n\n|  | Sa | Re | Ga | Ma | Pa |\n| --- | --- | --- | --- | --- | --- |\n| **Sa** | A | B | C | D | E |\n| **Re** | F | G | H | I | K |\n| **Ga** | L | M | N | O | P |\n| **Ma** | Q | R | S | T | U |\n| **Pa** | V | W | X | Y | Z |\n\n> Sa-Re · Sa-Sa · Ma-Ga · Re-Ga · Re-Ma · Ma-Re"
+   },
+   {
+    "title": "Paan, Sherbet and Water",
+    "kicker": "Envelope 2",
+    "whatsNew": "Three obvious suspects, three things he ate or drank. None of them fits the hakim's window.",
+    "body": "- **The paan (11:30 PM):** Forty guests ate from Champa's tray, the Nawab ate two. No one else fell ill. At 11:30 PM it is also 40 minutes too early for the hakim's window.\n- **The sherbet (12:20 AM):** The Nawab saw the Ustad wave it away: \"Singers' sherbet makes a sitarist's fingers sticky.\" Gulnar Bai drank it herself, and is perfectly well.\n- **The water (12:55 AM):** Pandit Shivnath poured it from the common jug after the dry mouth had already begun. Three other musicians drank from the same jug.\n\nOne thing passed into the Ustad's hands inside the window: at 12:40 AM, Bashir gave him a fresh mizrab, saying the old one had bent. Every musician in Lucknow knew the Ustad's habit: before slipping on a new mizrab, he held it between his lips to warm the wire."
+   },
+   {
+    "title": "Six Guests, Five Secrets",
+    "kicker": "Envelope 3",
+    "whatsNew": "The heir was never going to be Bashir, and Bashir knew it.",
+    "body": "- **The Nawab** is bankrupt; his family jewels were pawned a month ago. He hoped the mehfil would bring patrons back.\n- **Champa** has been selling silver varq and spoons from the Nawab's pantry. She feared the hakim's search would find her hoard.\n- **Pandit Shivnath** had secretly accepted a post at the Rampur court and was to leave Lucknow within the week.\n- **Gulnar Bai** is the Ustad's daughter, never acknowledged. The couplet was his first gift to her in thirty years, his way of making peace before the city.\n- **Bashir:** A sealed letter in the Ustad's sherwani, to be read at the mehfil, names his nephew **Zafar Ali** as heir to the gharana and its notebook. In the margin: *\"Not Bashir. He has been copying my compositions and selling them to the Rampur musicians.\"*\n\nA servant says Bashir was alone with the mizrab box in the corridor at 12:30 AM, \"turning the mizrabs one by one in the lamplight\"."
+   },
+   {
+    "title": "The Mizrab",
+    "kicker": "Envelope 4",
+    "whatsNew": "The poison is found exactly where the window points.",
+    "body": "- The mizrab still on the Ustad's finger has a greenish-brown paste caught in its coils. The hakim touches it to his tongue and spits: bitter, numbing. *Dhatura.*\n- The \"bent\" old mizrab is in the box. It is perfectly straight.\n- In Bashir's string bag, under coils of spare wire: crushed dhatura seed husks wrapped in a twist of paper.\n- In his bedding: a notebook in his hand, copying the Ustad's secret compositions, and a letter from Rampur promising payment \"for the remaining pieces\".\n\nBashir says the seeds are for his aching teeth."
+   }
+  ],
+  "key": {
+   "killer": "Bashir Ahmed",
+   "whatHappened": "Bashir had been selling the Ustad's secret compositions to Rampur. He learned the Ustad knew, and that the heir would be Zafar, not him. At 12:30 AM he smeared dhatura paste inside the coil of a mizrab. At the 12:40 AM pause he handed it over as a \"fresh\" one, knowing the Ustad would hold it between his lips. The dry mouth began around 12:55; he collapsed at 1:10 AM. Bashir trusted that everyone would blame the paan or the sherbet.",
+   "motives": [
+    "To protect a hoard of stolen silver from a search",
+    "Anger at being disowned as his child",
+    "To escape a debt of unpaid fees",
+    "Revenge for years of public insults during performances",
+    "Revenge for being passed over as heir, and to keep his selling of the Ustad's compositions secret"
+   ],
+   "correctMotive": 4,
+   "proving": [
+    "The hakim's 12:10–12:45 window",
+    "Paan, sherbet and water ruled out",
+    "The habit of warming the mizrab in his lips",
+    "The \"bent\" mizrab that isn't bent",
+    "Paste in the mizrab coil",
+    "Dhatura husks in Bashir's string bag",
+    "The letter naming Zafar"
+   ],
+   "decoys": [
+    "The paan from Champa's tray",
+    "Gulnar Bai's sherbet",
+    "The water Pandit Shivnath poured",
+    "The Nawab's unpaid fees"
+   ],
+   "redHerrings": "the Nawab's debts, Champa's theft, the Pandit's secret post and Gulnar Bai's parentage are all true, and none of them is murder.",
+   "eggs": [
+    "The six ragas on the programme — **B**ihag, **A**dana, **S**hree, **H**ameer, **I**man, **R**ageshri — spell **BASHIR**.",
+    "The diary cipher decodes, letter by letter, to **B-A-S-H-I-R**.",
+    "The Ustad's couplet: \"the hand that tunes his strings, that sits each night so near\" — only his disciple tuned his strings."
+   ]
+  }
+ },
+ {
+  "id": "tower-n",
+  "era": "2041",
+  "setting": "Gurugram smart high-rise",
+  "place": "Gurugram",
+  "number": "06",
+  "title": "Tower N",
+  "difficulty": "Hard",
+  "when": "Gurugram · a Thursday night in March 2041",
+  "teaser": "The flat logs every door, every lift and every heartbeat. The logs say the victim was alive when the killer was on a livestream in front of 200 people.",
+  "suspects": [
+   {
+    "name": "Meher Sood",
+    "age": 37,
+    "role": "his wife"
+   },
+   {
+    "name": "Arjun Khanna",
+    "age": 40,
+    "role": "former co-founder"
+   },
+   {
+    "name": "Dhruv Sood",
+    "age": 24,
+    "role": "his younger brother"
+   },
+   {
+    "name": "Nisha Rawat",
+    "age": 29,
+    "role": "Vikrant's personal trainer"
+   },
+   {
+    "name": "Saroj Devi",
+    "age": 50,
+    "role": "domestic help"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "The Briefing",
+    "kicker": "Case file",
+    "whatsNew": "A developer dead in a flat no one entered after 10:31 PM. His fitness band says his heart stopped at 11:12 PM.",
+    "body": "- **Victim:** Vikrant Sood, 39 — founder of Sood Skyline, the company that built Tower N\n- **Where:** Flat 3204, 32nd floor, Tower N, Sood Skyline Residences\n- **Found:** 7:30 AM, by his domestic help\n- **Cause of death:** a blow to the head\n- **Weapon:** a 16 kg kettlebell from his home gym, wiped clean\n- **Fitness band:** heart rate stopped at **11:12 PM**\n- **Doctor's estimate:** between 9:30 PM and 12:30 AM\n- **Missing:** the fitness band itself; its data reached the cloud, but the band was not on his wrist\n\nTower N records everything: a smart lock logs every code, a doorbell camera films every visitor, and the lifts log every fob. Vikrant's band streamed his heartbeat to the cloud whenever it was near a paired device.\n\nAccording to the logs, after his trainer left at 10:31 PM, nobody entered Flat 3204 until morning.\n\n**Easter eggs:** This case file hides three easter eggs. Each one, on its own, points to the killer. Find all three and you'll know who did it — but HQ only accepts a verdict backed by evidence.\n\n## The Suspects\n\n**Meher Sood, 37 — his wife, separated.** Staying with her parents in Delhi during the divorce. Main beneficiary of his life insurance. *Says:* \"I was at a dinner in Vasant Vihar all night.\"\n\n**Arjun Khanna, 40 — former co-founder.** Pushed out of Sood Skyline three months ago; told a business podcast that Vikrant \"builds on lies\". *Says:* \"I was at a bar in Cyber Hub. Check my payments.\"\n\n**Dhruv Sood, 24 — his younger brother.** Owes ₹18 lakh in online betting debts; Vikrant refused to pay them again. *Says:* \"I came by around 11:40 to talk. He didn't answer. I left.\"\n\n**Nisha Rawat, 29 — Vikrant's personal trainer.** Trained him three nights a week for eight months; lives and teaches in Tower M next door. Her profile reads: *\"Every rep is for M. Almora → Gurugram.\"* *Says:* \"I left at 10:31. At 11 I went live with 200 people for my night class. Check the stream.\"\n\n**Saroj Devi, 50 — domestic help.** Has the door code. Found the body. *Says:* \"I came at 7:30 like every day and found him on the gym floor.\"\n\n## Initial Timeline\n\n| Time | What happened | Source |\n| --- | --- | --- |\n| 8:55 PM | Nisha enters Flat 3204 | Smart lock (trainer code) |\n| 10:12 PM | Vikrant messages Meher | His phone |\n| 10:31 PM | Nisha leaves Flat 3204 | Smart lock |\n| 10:50 PM | Remote unlock attempt from Meher's app — denied | Smart lock |\n| 11:00 PM | Nisha's livestream class begins, Tower M | Stream archive |\n| 11:12 PM | Vikrant's heart rate stops | Fitness band cloud |\n| 11:30 PM | Livestream ends | Stream archive |\n| 11:40 PM | Dhruv rings the bell; no answer; leaves 11:44 | Doorbell camera, lift log |\n| 11:50 PM | Arjun pays a bar bill in Cyber Hub | Card record |\n| 7:30 AM | Saroj finds the body | Smart lock (help code) |\n\n## Your Assignment\n\n- Who killed Vikrant Sood, and when did he really die?\n- How did a dead man's heart keep \"beating\" until 11:12 PM?\n- Where did the band go?\n- What links the killer to Tower K?"
+   },
+   {
+    "title": "The Smart Flat",
+    "kicker": "Envelope 1",
+    "whatsNew": "The flat's logs are clean. That's exactly why the band matters.",
+    "body": "- **Smart lock:** after Nisha's exit at 10:31 PM, the only events are Meher's denied remote unlock (10:50 PM), two wrong codes typed at the door (11:41 PM), and Saroj's code (7:30 AM).\n- **Doorbell camera, 11:40–11:44 PM:** Dhruv rings twice, then types a code twice. Both are wrong. He leaves, swearing.\n- **Lift log:** Dhruv's fob goes up to 32 at 11:39 PM and down at 11:44 PM. Nobody else visits the 32nd floor until morning.\n- **Vikrant's 10:12 PM message to Meher:** *\"Sign the papers or don't, I'm done arguing. Trainer's in a mood tonight. Said she's doing this for someone she lost. Weird.\"*\n- **The home gym whiteboard,** in Nisha's handwriting, shows his last workout plan: *\"Kettlebell swings — reps: 14 · 9 · 19 · 8 · 1.\"*"
+   },
+   {
+    "title": "Heartbeat",
+    "kicker": "Envelope 2",
+    "whatsNew": "The band's data doesn't belong to a man relaxing at home. And it synced from the wrong building.",
+    "body": "The band's cloud record for the night:\n\n| Time | Reading |\n| --- | --- |\n| 9:00–10:18 PM | Heart rate 110–150 bpm (training session) |\n| 10:19 PM | Spike to 171 bpm |\n| 10:21–10:29 PM | **Off-wrist.** No readings. |\n| 10:29–10:58 PM | Heart rate 72–96 bpm; 1,100 steps |\n| 11:00–11:12 PM | Heart rate 150–165 bpm; 1,300 steps |\n| 11:12 PM | Off-wrist. No further readings. |\n\nThe band uploads only through a paired phone or gym hub. Vikrant's phone, found beside him, received nothing after 10:31 PM. The data from 10:31 PM onward was uploaded at **11:31 PM** through a device called **NR-STUDIO-HUB**, registered in Tower M.\n\nIn a frame of Nisha's livestream at 11:06 PM, she raises her left arm for a stretch. **Two bands** are visible on her wrist."
+   },
+   {
+    "title": "Five People, Five Lies",
+    "kicker": "Envelope 3",
+    "whatsNew": "Four suspects lied about something. Three of their lies are about money.",
+    "body": "- **Meher:** The dinner host confirms she was in Vasant Vihar until 1 AM. The denied unlock was her trying to get into the flat for the jewellery safe before the divorce settlement. Vikrant had removed her from the lock that morning.\n- **Arjun:** Card payments at 10:15 PM and 11:50 PM and bar CCTV place him in Cyber Hub all night. His secret: last week he sent a journalist internal files about the **Tower K collapse of 2033**, to reopen the case.\n- **Dhruv:** The wrong codes were his attempt to get in and take a watch to sell. He admits it. The doorbell camera never shows the door open.\n- **Saroj:** Two of Vikrant's watches are found at a pawn shop under her name, pawned over six months. She had nothing to do with that night.\n- **Nisha:** Says Vikrant was \"stretching and happy\" when she left at 10:31 PM."
+   },
+   {
+    "title": "Tower K",
+    "kicker": "Envelope 4",
+    "whatsNew": "The motive is eight years old.",
+    "body": "- **Arjun's leaked files:** in 2033, Tower K of Sood Skyline Residences collapsed during construction. Seven workers died. The inquiry found cheap concrete had been ordered on Vikrant's signature; he was never charged.\n- **The list of the dead** includes *\"Mohit Rawat, 22, from Almora.\"*\n- **Nisha's ID** gives her hometown as Almora. Her emergency contact form, eight months old, lists \"next of kin: none — brother deceased, 2033\".\n- **The kettlebell handle,** though wiped, still holds traces of **gym chalk** (magnesium carbonate) in its grip texture. Vikrant never used chalk; Nisha chalks her hands for every class.\n- **The band** is found the next day in the waste chute room of **Tower M**, its strap stretched to the last hole.\n\nNisha says she has never heard of Tower K."
+   }
+  ],
+  "key": {
+   "killer": "Nisha Rawat",
+   "whatHappened": "Nisha's brother Mohit died in the Tower K collapse. She took the job as Vikrant's trainer to get close to him. At about 10:20 PM, during their session, she struck him with the kettlebell (the 171 bpm spike, then off-wrist from 10:21 PM). She wiped the kettlebell, strapped his band onto her own wrist at 10:29 PM and left at 10:31 PM, so the band kept \"living\" on her pulse. She walked home and taught her 11 PM class wearing both bands, then slipped his off at 11:12 PM, mid-class, to fake a time of death when she had 200 witnesses. Her studio hub uploaded the data at 11:31 PM, and she dropped the band down Tower M's waste chute.",
+   "motives": [
+    "To steal a watch to pay off betting debts",
+    "To hide months of pawned watches",
+    "Revenge for her brother's death in the Tower K collapse",
+    "To collect his life insurance before the divorce",
+    "Revenge for being pushed out of the company"
+   ],
+   "correctMotive": 2,
+   "proving": [
+    "The off-wrist gap at 10:21–10:29 PM",
+    "The resting heart rate and steps after 10:29 PM",
+    "The upload through NR-STUDIO-HUB",
+    "Two bands in the livestream frame",
+    "Chalk on the kettlebell",
+    "The band in Tower M's chute",
+    "Mohit Rawat of Almora"
+   ],
+   "decoys": [
+    "Meher's denied remote unlock",
+    "Dhruv's two wrong door codes",
+    "Arjun's podcast insult",
+    "Saroj's pawned watches"
+   ],
+   "redHerrings": "Meher (insurance, failed unlock), Arjun (grudge, leaked files), Dhruv (debts, wrong codes) and Saroj (pawned watches) all lied about something, but the logs and witnesses clear each of them.",
+   "eggs": [
+    "The whiteboard reps **14 · 9 · 19 · 8 · 1** are letters of the alphabet: **N-I-S-H-A**.",
+    "Her profile line, \"Every rep is for **M.** Almora → Gurugram\", is her brother Mohit, killed in Tower K.",
+    "Vikrant's last message: the trainer was \"doing this for someone she lost\"."
+   ]
+  }
+ }
+]

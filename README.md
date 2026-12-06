@@ -1,42 +1,26 @@
-# STRIDE TRIBE — Murder Mystery Run
+# Mystery Run (working name)
 
-Teams run laps. Game Masters (HQ) release one chapter per lap. Five cases, five chapters each
-(Chapter 1 = case briefing, Chapters 2–5 = evidence envelopes 1–4).
+A live murder mystery for run clubs. Hosts buy an event, pick cases and act as Game Master; team leads register with a join code; every lap releases the next evidence envelope.
 
-## Who can do what
-| Role | Signs in with | Can |
+## Roles
+| Role | Signs in at | With |
 |---|---|---|
-| Super admin (2 of them) | Password only (`ADMIN_PASSWORD_1`, `ADMIN_PASSWORD_2`) | Release/lock chapters per team or for everyone, change a team's case, reset pass keys, read notes & verdicts, open/close registration, delete teams |
-| Team leader | Team name + pass key they chose at registration | Read released chapters (and go back to earlier ones), chapter notes, team notebook, suspect board, file one final verdict after chapter 5 |
+| Owner (you) | `/owner` (not linked anywhere) | `OWNER_PASSWORD` |
+| Host | `/host/login` | email + password they chose |
+| Co-host | `/hq/login` | event code + 6-digit PIN from the host |
+| Team lead | `/join` → `/e/CODE` | team name + pass key |
 
-Locked chapters never leave the server, so nobody can peek at them in the browser.
+## Money
+Hosts pay per event (Small ₹1,499 / 15 teams, Large ₹2,999 / 40 teams, 3 cases included, ₹299 per extra case).
+Until online payments are added, hosts pay by UPI and you press **Mark paid** in `/owner`. Your own events are free.
 
-## Deploy to Vercel (≈10 minutes)
-1. Push this folder to a new GitHub repo (keep it separate from the Lovable repo).
-2. vercel.com → **Add New → Project** → import the repo → Deploy (framework is auto-detected as Next.js).
-3. In the project: **Storage → Create Database → Upstash (Redis)** → connect it to the project.
-   This adds `KV_REST_API_URL` / `KV_REST_API_TOKEN` automatically. Free tier is plenty.
-4. **Settings → Environment Variables**, add:
-   - `ADMIN_PASSWORD_1` — admin one's password
-   - `ADMIN_PASSWORD_2` — admin two's password
-   - `SESSION_SECRET` — any long random string (e.g. output of `openssl rand -base64 32`)
-5. **Deployments → ⋯ → Redeploy** so the new variables take effect.
-6. Open `your-site.vercel.app/admin/login` — if anything's missing, HQ shows a red "Setup needed" banner.
+## Environment variables (Vercel → Settings → Environment Variables)
+- `OWNER_PASSWORD` – your private owner password
+- `SESSION_SECRET` – long random string
+- `PAYMENT_UPI_ID` – UPI ID hosts pay to (e.g. name@okhdfcbank)
+- `CONTACT_WHATSAPP` – optional, your WhatsApp number with country code (e.g. 919876543210)
+- `NEXT_PUBLIC_BRAND_NAME` – optional, the product name once decided
+- Upstash Redis variables – added automatically by the Upstash integration. All data lives under the `mr:` key prefix.
 
-## Race-day flow
-- Before the run: teams register on their phones. By default cases are spread evenly across all five;
-  HQ can switch to "everyone gets case X" or move a single team.
-- Start line: HQ taps **Chapter 1** under "Release to every team".
-- Each time a team crosses the line: HQ taps **Release ch N** on that team's row. Their phone updates by itself within a few seconds.
-- After chapter 5 the Verdict tab unlocks; each team files one accusation (suspect + motive + full explanation). HQ reads them in the team's row.
-
-## Run locally
-```
-npm install
-npm run dev
-```
-Without Redis env vars it stores data in `.data/db.json`. Local admin passwords default to `hq-one` / `hq-two`.
-
-## Editing case text
-All case content lives in `lib/cases.ts`. Formatting: `## heading`, `### subheading`, `- list item`,
-`> quoted document`, `@ 9:15 PM | timeline entry`, `**Label:** value`.
+## Content
+Cases live in `lib/content/cases.json` (generated from the Case Library doc). Prices and points are in `lib/config.ts`.

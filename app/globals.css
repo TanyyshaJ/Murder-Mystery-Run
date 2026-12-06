@@ -1,14 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #08131a;
-  --color-night: #0d1e27;
-  --color-deep: #132b38;
-  --color-navy: #234659;
-  --color-tide: #2f5b72;
-  --color-cream: #f0ead2;
-  --color-bone: #d8d0b4;
-  --color-fog: #9fa9a6;
+  --color-ink: #0a0b0d;
+  --color-night: #111316;
+  --color-deep: #191c21;
+  --color-navy: #1d2127;
+  --color-tide: #3a4048;
+  --color-cream: #eee6d3;
+  --color-tape: #f2c230;
+  --color-tape-deep: #c99a12;
+  --color-bone: #d4cab2;
+  --color-fog: #9b978d;
   --color-paper: #ebe3c9;
   --color-paper-dark: #dcd2b2;
   --color-ink-text: #1b262c;
@@ -52,8 +54,8 @@ body {
   color: var(--color-cream);
   font-family: var(--font-sans);
   background:
-    radial-gradient(1200px 600px at 50% -10%, rgb(35 70 89 / 0.75), transparent 70%),
-    radial-gradient(900px 500px at 100% 110%, rgb(19 43 56 / 0.9), transparent 70%),
+    radial-gradient(1100px 560px at 50% -10%, rgb(60 56 48 / 0.55), transparent 70%),
+    radial-gradient(900px 500px at 100% 110%, rgb(40 20 18 / 0.6), transparent 70%),
     var(--color-ink);
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
@@ -113,7 +115,7 @@ body::after {
   min-height: 3.25rem;
   border-radius: 0.5rem;
   border: 1px solid rgb(240 234 210 / 0.18);
-  background: rgb(8 19 26 / 0.6);
+  background: rgb(10 11 13 / 0.7);
   padding: 0.75rem 1rem;
   color: var(--color-cream);
   font-size: 1rem;
@@ -132,15 +134,15 @@ body::after {
 }
 .btn:active { transform: scale(0.98); }
 .btn:disabled { opacity: 0.5; cursor: not-allowed; }
-.btn-primary { background: var(--color-cream); color: var(--color-navy); }
-.btn-primary:hover { background: #fff8e2; }
-.btn-ghost { border: 1px solid rgb(240 234 210 / 0.22); background: rgb(19 43 56 / 0.5); color: var(--color-cream); }
-.btn-ghost:hover { background: rgb(35 70 89 / 0.7); }
+.btn-primary { background: var(--color-tape); color: #111; }
+.btn-primary:hover { background: #ffd447; }
+.btn-ghost { border: 1px solid rgb(240 234 210 / 0.22); background: rgb(28 31 36 / 0.6); color: var(--color-cream); }
+.btn-ghost:hover { background: rgb(50 55 62 / 0.8); }
 .btn-sm { min-height: 2.5rem; padding: 0 0.9rem; font-size: 0.8rem; }
 
 .card {
   border: 1px solid rgb(240 234 210 / 0.12);
-  background: linear-gradient(180deg, rgb(19 43 56 / 0.75), rgb(13 30 39 / 0.75));
+  background: linear-gradient(180deg, rgb(28 31 36 / 0.8), rgb(17 19 22 / 0.8));
   border-radius: 0.9rem;
   backdrop-filter: blur(6px);
 }
@@ -161,7 +163,7 @@ body::after {
   opacity: 0.25; mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='p'><feTurbulence type='fractalNoise' baseFrequency='0.6' numOctaves='2'/><feColorMatrix values='0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.25  0 0 0 0.5 0'/></filter><rect width='100%' height='100%' filter='url(%23p)'/></svg>");
 }
-.doc { font-family: var(--font-type); font-size: 1rem; line-height: 1.65; }
+.doc { font-family: var(--font-sans); font-size: 1.02rem; line-height: 1.6; }
 .doc h2 {
   font-family: var(--font-display); font-style: italic; font-weight: 800; font-stretch: 112%;
   text-transform: uppercase; letter-spacing: 0.06em; font-size: 1.05rem;
@@ -210,3 +212,21 @@ textarea.notes {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* crime-scene tape strip */
+.tape {
+  background: repeating-linear-gradient(-45deg, var(--color-tape) 0 18px, #111 18px 36px);
+}
+.tape-label {
+  background: var(--color-tape); color: #111; font-family: var(--font-display); font-weight: 800; font-style: italic;
+  text-transform: uppercase; letter-spacing: 0.12em;
+}
+.pill { display:inline-flex; align-items:center; gap:.3rem; border-radius:999px; padding:.15rem .6rem; font-size:.68rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+.pill-easy { background: rgb(74 140 92 / .2); color:#9fd8ab; border:1px solid rgb(74 140 92 / .5); }
+.pill-medium { background: rgb(242 194 48 / .15); color:#f2c230; border:1px solid rgb(242 194 48 / .45); }
+.pill-hard { background: rgb(184 50 42 / .2); color:#f08a80; border:1px solid rgb(184 50 42 / .55); }
+.doc table { width:100%; border-collapse: collapse; margin: .8rem 0; font-size: .92em; }
+.doc th, .doc td { border-bottom: 1px solid rgb(27 38 44 / .2); padding: .35rem .5rem; text-align:left; vertical-align: top; }
+.doc th { font-weight:700; text-transform: uppercase; font-size:.72rem; letter-spacing:.08em; color: rgb(27 38 44 / .7); }
+.doc .tbl { overflow-x:auto; }
+.whatsnew { border-left: 4px solid var(--color-tape-deep); background: rgb(242 194 48 / .14); padding: .7rem 1rem; border-radius: 0 6px 6px 0; }
